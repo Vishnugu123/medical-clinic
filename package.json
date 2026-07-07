@@ -1,0 +1,9 @@
+{
+  "name": "medicare-clinic-landing-page",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Responsive MediCare Clinic landing page with services, doctors, appointments, contact details, and map.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
